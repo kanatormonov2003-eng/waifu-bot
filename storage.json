@@ -1,0 +1,213 @@
+{
+  "players": {
+    "5634153071": {
+      "crystals": 10,
+      "dust": 80,
+      "gold": 700,
+      "waifus": [
+        {
+          "name": "Сана",
+          "rarity": "N",
+          "role": "Саппорт",
+          "hp": 66,
+          "atk": 11,
+          "def": 6,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Нацуми",
+          "rarity": "SR",
+          "role": "Ассасин",
+          "hp": 117,
+          "atk": 24,
+          "def": 7,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Аой",
+          "rarity": "R",
+          "role": "Ассасин",
+          "hp": 85,
+          "atk": 15,
+          "def": 6,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Коко",
+          "rarity": "N",
+          "role": "Саппорт",
+          "hp": 67,
+          "atk": 9,
+          "def": 7,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Хина",
+          "rarity": "R",
+          "role": "Ассасин",
+          "hp": 108,
+          "atk": 19,
+          "def": 5,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Котори",
+          "rarity": "R",
+          "role": "Саппорт",
+          "hp": 106,
+          "atk": 14,
+          "def": 6,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Хана",
+          "rarity": "N",
+          "role": "Ассасин",
+          "hp": 73,
+          "atk": 9,
+          "def": 5,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Мику",
+          "rarity": "R",
+          "role": "Хиллер",
+          "hp": 89,
+          "atk": 16,
+          "def": 9,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Рина",
+          "rarity": "R",
+          "role": "Ассасин",
+          "hp": 108,
+          "atk": 14,
+          "def": 8,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Сумире",
+          "rarity": "SR",
+          "role": "Дамагер",
+          "hp": 130,
+          "atk": 22,
+          "def": 9,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Нана",
+          "rarity": "N",
+          "role": "Дамагер",
+          "hp": 64,
+          "atk": 14,
+          "def": 4,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        },
+        {
+          "name": "Эмилия",
+          "rarity": "SR",
+          "role": "Танк",
+          "hp": 140,
+          "atk": 24,
+          "def": 11,
+          "level": 1,
+          "xp": 0,
+          "imgs": [],
+          "photo_index": 0,
+          "locked": false,
+          "favorite": false
+        }
+      ],
+      "inv": {},
+      "last_daily": 1756252076,
+      "stats": {
+        "pve_wins": 2,
+        "pvp_wins": 0
+      },
+      "pity": {
+        "standard": 8,
+        "rateup": 0
+      },
+      "quests": {
+        "_day": 20327,
+        "rolls": {
+          "need": 5,
+          "have": 5,
+          "reward": {
+            "crystals": 20
+          }
+        },
+        "battles": {
+          "need": 3,
+          "have": 2,
+          "reward": {
+            "gold": 150
+          }
+        },
+        "wins": {
+          "need": 1,
+          "have": 1,
+          "reward": {
+            "dust": 15
+          }
+        }
+      }
+    }
+  }
+}
